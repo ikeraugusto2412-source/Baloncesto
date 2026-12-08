@@ -15,6 +15,7 @@ class Player {
     private String name;
     private int number;
     private int edad;
+    private int points;
 
     public Player(String name, int number, int edad) {
         this.name = name;
@@ -30,8 +31,12 @@ class Player {
     public int score() {
         Random random = new Random(); 
         int randomScore = random.nextInt(0, 4);    
+        points += randomScore ;
         return randomScore;
 
+    }
+    public int getPoints(){
+        return points;
     }
 
     @Override
