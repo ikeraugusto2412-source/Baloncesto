@@ -17,6 +17,8 @@ public class Baloncesto {
 //    static ArrayList<Integer> numbers = new ArrayList<>();
     static ArrayList<Player> players = new ArrayList<>();
     static Scanner scanner = new Scanner(System.in);
+    static Team equipo1 = new Team("Equipo 1");
+    static Team equipo2 = new Team("Equipo 2");
 
     /**
      * @param args the command line arguments
@@ -35,36 +37,10 @@ public class Baloncesto {
 //                    int playerEdad = scanner.nextInt();
 //                    
 //                    Player player = new Player (playerName, playerNumber,playerEdad);
-                    Player player1 = new Player("Carlos Martínez", 1, 28);
-                    Player player2 = new Player("Javier López", 2, 24);
-                    Player player3 = new Player("Miguel Torres", 4, 31);
-                    Player player4 = new Player("Alejandro Ruiz", 5, 22);
-                    Player player5 = new Player("Diego Fernández", 6, 26);
-                    Player player6 = new Player("Sergio Navarro", 8, 29);
-                    Player player7 = new Player("Pablo Romero", 9, 23);
-                    Player player8 = new Player("Adrián Gil", 10, 27);
-                    Player player9 = new Player("Hugo Sánchez", 11, 19);
-                    Player player10 = new Player("Iván Moreno", 7, 33);
-                    
-                    System.out.println(player9.score());
-                    
-                    //eq1.addPlayer(player1);
-                    addPlayer(player2);
-                    addPlayer(player3);
-                    addPlayer(player4);
-                    addPlayer(player5);
-                    addPlayer(player6);
-                    addPlayer(player7);
-                    addPlayer(player8);
-                    addPlayer(player9);
-                    addPlayer(player10);
-                    
+
                     break;
                 case 2:
                     showTeam();
-                    break;
-                case 3:
-                    getScore();
                     break;
                 case 5:
                     end = true;
@@ -104,7 +80,7 @@ public class Baloncesto {
         return option;
     }
 
-    private static void getScore() {
+    private static void autoTeam() {
 
     }
 }
