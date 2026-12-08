@@ -37,10 +37,7 @@ public class Baloncesto {
                     // int playerEdad = scanner.nextInt();
                     //
                     // Player player = new Player (playerName, playerNumber,playerEdad);
-                    Player prueba = new Player("Test", 99, 20);
-                    System.out.println("tirada 1: " + prueba.score());
-                    System.out.println("tirada 2: " + prueba.score());
-                    System.out.println("total: " + prueba.getPoints());
+                    
                     break;
                 case 2:
                     showTeam();
