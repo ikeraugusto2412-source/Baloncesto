@@ -16,7 +16,7 @@ class Team {
     
     private String name;
     private int points = 0;
-    private final ArrayList<Player> players = new ArrayList<>();
+    private final ArrayList<Player> players = new ArrayList<>(); //ya lo tenia echo
 
     public Team(String name) {
         this.name = name;          
