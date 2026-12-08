@@ -17,8 +17,8 @@ public class Baloncesto {
     // static ArrayList<Integer> numbers = new ArrayList<>();
     static ArrayList<Player> players = new ArrayList<>();
     static Scanner scanner = new Scanner(System.in);
-    static Team equipo1 = new Team("Equipo 1");
-    static Team equipo2 = new Team("Equipo 2");
+    static Team team1 = new Team("Equipo 1");
+    static Team team2 = new Team("Equipo 2");
 
     /**
      * @param args the command line arguments
